@@ -1,0 +1,134 @@
+   * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+   
+    .video-container {
+      position: relative;
+      height: 100vh;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .video-container video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(60%);
+      z-index: 1;
+    }
+
+   
+    .text-overlay {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      z-index: 3;
+    }
+
+    .text-overlay h1,
+    .text-overlay h2 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+      opacity: 0;
+      animation-timing-function: ease-in-out;
+    }
+
+    .text-overlay h1 {
+      animation: fadeInOut 1s forwards;
+    }
+
+    .text-overlay h2 {
+      animation: fadeIn 1s 1s forwards;
+    }
+
+    @keyframes fadeInOut {
+      0% { opacity: 0; transform: translateY(30px); }
+      25%, 75% { opacity: 1; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(-30px); }
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(30px); }
+      50%, 100% { opacity: 1; transform: translateY(0); }
+    }
+
+
+    .read-more {
+        animation: showButton 1s forwards;
+    }
+
+    @keyframes showButton {
+      0%, 70% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+
+    .read-more a {
+      display: inline-block;
+      text-decoration: none;
+      background: #ff3c78;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .read-more a:hover {
+      background: #ff5f91;
+    }
+
+    
+    .about {
+      position: relative;
+      z-index: 5;
+      background: #111;
+      padding: 120px 20px;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      max-width: 700px;
+      margin: 0 auto 40px;
+      color: #ccc;
+      line-height: 1.7;
+      font-size: 1.1rem;
+    }
+
+    
+    .social {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .social a {
+      text-decoration: none;
+      font-size: 1.8rem;
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    .social a:hover {
+      color: #ff3c78;
+    }
